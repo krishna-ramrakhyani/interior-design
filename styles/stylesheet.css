@@ -180,10 +180,11 @@
     background: var(--primary-color);
     color: var(--light-color);
     padding: 7rem 8.7rem 5rem 2rem;
-    min-height: 100vh;
+    min-height: 37%;
     position: sticky;
     top: 0;
     left: 0;
+    bottom: 0;
 }
 #sidebar>.sidebar-content{
   display: grid;
@@ -207,13 +208,14 @@
   * Header
 */
 #main-content{
+  position: relative;
   padding: 7.5rem 4rem;
 }
 .page-header h1{
-  font-weight: 600;
+  font-weight: 500;
 }
 .page-header p{
-  font-weight: 600;
+  font-weight: 500;
   color: var(--primary-color);
 }
 .red-design{
@@ -231,4 +233,23 @@
   /* grid-template-rows: repeat(3, 1fr); */
   grid-template-columns: repeat(2, 6fr);
   grid-gap: 1rem;
+}
+
+/**
+  * Services Section
+*/
+
+#services>.container h2{
+  font-weight: 500;
+  color: var(--primary-color);
+}
+.red-design2{
+  width: 50px;
+  border-radius: 4px;
+  background: var(--primary-color);
+  border: solid 5px var(--primary-color);
+}
+
+.mb-2{
+  margin-bottom: 2rem;
 }
