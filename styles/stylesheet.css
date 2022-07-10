@@ -3,7 +3,7 @@
 */
 :root {
     --primary-color: #f44336;
-    --secondary-color: #616161;
+    --secondary-color: #dedddd;
     --light-color: #F3F3F3;
     --dark-color: #333;
     --max-width: 1120px;
@@ -107,7 +107,7 @@
   
   .bg-secondary {
     background-color: var(--secondary-color);
-    color: #FFF;
+    color: var(--dark-color);
   }
   
   .bg-dark a,
@@ -179,12 +179,10 @@
     width: 300px;
     background: var(--primary-color);
     color: var(--light-color);
-    padding: 7rem 8.7rem 5rem 2rem;
-    min-height: 37%;
+    padding: 7rem 8.7rem 12.4rem 2rem;
     position: sticky;
     top: 0;
     left: 0;
-    bottom: 0;
 }
 #sidebar>.sidebar-content{
   display: grid;
@@ -203,6 +201,10 @@
 .sidebar-btn:hover{
     background: var(--light-color);
     color: var(--dark-color);
+}
+h2{
+  font-weight: 500;
+  color: var(--primary-color);
 }
 /**
   * Header
@@ -239,10 +241,6 @@
   * Services Section
 */
 
-#services>.container h2{
-  font-weight: 500;
-  color: var(--primary-color);
-}
 .red-design2{
   width: 50px;
   border-radius: 4px;
@@ -252,4 +250,22 @@
 
 .mb-2{
   margin-bottom: 2rem;
+}
+
+/**
+  * Designers Section
+*/
+.our-designers{
+  font-weight: 600;
+}
+.team-members{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 1rem;
+}
+.p-10{
+  padding: 10px;
+}
+.light-weight{
+  font-weight: 300;
 }
