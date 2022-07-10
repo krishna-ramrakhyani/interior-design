@@ -221,3 +221,14 @@
   border-radius: 4px;
   border: solid 5px var(--primary-color);
 }
+
+/**
+  * PhotoGrid Section
+*/
+
+#photo-grid>.container{
+  display: grid;
+  /* grid-template-rows: repeat(3, 1fr); */
+  grid-template-columns: repeat(2, 6fr);
+  grid-gap: 1rem;
+}
