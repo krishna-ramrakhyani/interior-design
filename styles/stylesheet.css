@@ -301,3 +301,24 @@ li.list{
 .package .btn-primary:hover{
   background: #000;
 }
+/**
+* Contact
+*/
+#contact form {
+  margin-top: 20px;
+}
+.form-group {
+  margin-bottom: 10px;
+}
+.form-group .form-label,
+.form-group .form-control {
+  display: block;
+  width: 100%;
+}
+
+.form-group .form-control {
+  padding: .5rem;
+}
+button.btn{
+  padding: 15px 0;
+}
