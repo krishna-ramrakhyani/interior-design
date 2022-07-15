@@ -5,7 +5,7 @@
     --primary-color: #f44336;
     --secondary-color: #dedddd;
     --light-color: #F3F3F3;
-    --dark-color: #333;
+    --dark-color: #616161;
     --max-width: 1120px;
   }
   h1{
@@ -107,14 +107,9 @@
   
   .bg-secondary {
     background-color: var(--secondary-color);
-    color: var(--dark-color);
+    color: #000;
   }
   
-  .bg-dark a,
-  .bg-primary a,
-  .bg-secondary a {
-    color: #FFF;
-  }
   
   .py-1 { padding: 1.5rem 0; }
   .py-2 { padding: 2rem 0; }
@@ -180,6 +175,7 @@
     background: var(--primary-color);
     color: var(--light-color);
     padding: 7rem 8.7rem 12.4rem 2rem;
+    /* min-height: 100vh; */
     position: sticky;
     top: 0;
     left: 0;
@@ -222,8 +218,8 @@ h2{
 }
 .red-design{
   width: 50px;
-  border-radius: 4px;
-  border: solid 5px var(--primary-color);
+  border-radius: 5px;
+  border: solid 6px var(--primary-color);
 }
 
 /**
@@ -233,7 +229,7 @@ h2{
 #photo-grid>.container{
   display: grid;
   /* grid-template-rows: repeat(3, 1fr); */
-  grid-template-columns: repeat(2, 6fr);
+  grid-template-columns: repeat(2, 1fr);
   grid-gap: 1rem;
 }
 
@@ -268,4 +264,40 @@ h2{
 }
 .light-weight{
   font-weight: 300;
+}
+
+/**
+  * Packages Section
+*/
+
+ul{
+  width: 100%;
+  /* border: solid 0.5px lightslategray; */
+}
+li.list{
+  text-align: center;
+  padding: 20px;
+  list-style: none;
+  border-bottom:  1px dotted black;
+}
+.package{
+  display: grid;
+  grid-template-columns: repeat(2, 6fr);
+  grid-gap: 1rem;
+}
+.list-head{
+  padding: 3rem;
+  text-align: center;
+}
+
+.list-btn{
+  background: #FFF;
+  color: #000;
+}
+.list-btn:hover{
+  background: #000;
+  color: #FFF;
+}
+.package .btn-primary:hover{
+  background: #000;
 }
