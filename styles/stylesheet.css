@@ -171,14 +171,14 @@
 */
 
 #sidebar{
-    width: 300px;
-    background: var(--primary-color);
-    color: var(--light-color);
-    padding: 7rem 8.7rem 12.4rem 2rem;
-    /* min-height: 100vh; */
-    position: sticky;
-    top: 0;
-    left: 0;
+  width: 300px;
+  background: var(--primary-color);
+  color: var(--light-color);
+  padding: 7rem 8.7rem 12.4rem 2rem;
+  /* min-height: 100vh; */
+  position: sticky;
+  top: 0;
+  left: 0;
 }
 #sidebar>.sidebar-content{
   display: grid;
